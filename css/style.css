@@ -1,0 +1,26 @@
+/* 1. Element selector - untuk semua h2 */
+h2 {
+  color: #0d6efd;
+}
+
+/* 2. Element selector - untuk semua perenggan */
+p {
+  line-height: 1.7;
+}
+
+/* 3. ID selector - untuk bahagian utama tentang */
+#kandungan {
+  background-color: #f8f9fa;
+}
+
+/* 4. Class selector - untuk tajuk Visi & Misi */
+.visi-misi {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+/* 5. Descendant selector - li dalam ul */
+ul li {
+  margin-bottom: 5px;
+}
