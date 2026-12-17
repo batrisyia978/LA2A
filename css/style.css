@@ -11,6 +11,16 @@ INLINE CSS: the style="" attribute on the map in tentang.html
   --jtmk-hijau: #00897b;
 }
 
+/* 1. Element selector - smooth scroll untuk semua page */
+html {
+  scroll-behavior: smooth;
+}
+
+/* 2. Group selector - rapatkan sikit semua tajuk */
+h1, h2 {
+  letter-spacing: -0.5px;
+}
+
 /* 1. Element selector - untuk semua h2 */
 h2 {
   color: #0d6efd;
