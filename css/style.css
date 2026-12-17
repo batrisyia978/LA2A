@@ -47,3 +47,8 @@ p {
 ul li {
   margin-bottom: 5px;
 }
+
+/* 3. Class selector */
+.hero {
+  background: linear-gradient(135deg, var(--jtmk-biru), var(--jtmk-biru-2) 60%, var(--jtmk-hijau));
+}
