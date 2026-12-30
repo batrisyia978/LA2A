@@ -23,11 +23,6 @@ h2 {
   letter-spacing: -0.5px;
 }
 
-/* 1. Element selector - untuk semua h2 */
-h2 {
-  color: #0d6efd;
-}
-
 /* 2. Element selector - untuk semua perenggan */
 p {
   line-height: 1.7;
@@ -107,3 +102,5 @@ a[href^="tel:"] {
 .navbar.bg-primary {
   background-color: var(--jtmk-biru) !important;
 }
+.sidebar-halaman { top: 5rem; }
+.bahagian { scroll-margin-top: 5rem; margin-bottom: 3rem; }
